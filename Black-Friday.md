@@ -5,7 +5,7 @@ At this page i tried to list some experiences from Friday.
 Not a mistake by itself, we partially used docker in earlier contests without any problems. docker allowed us to quickly change hosts and renew instances without any time-costing server setups! But there are two mistakes:
 
 ## CGROUP [Fixed]
-CGROUP Should be enabled and it was not available in any of our fresh ubuntu VMs. so we forced to switch completely to cloud for our `judgehost` (this caused the main problem that will be discussed later)
+CGROUP Should be enabled and it was not available in any of our fresh ubuntu VMs. As time limit we forced to switch completely to cloud for our `judgehost` (this caused the main problem that will be discussed later)
 
 ## CPU Affinity [Will be fixed soon]
 Current dockerized environment had one big mistake, docker won't handle cpu affinity as `judgehost` is directly managing cgroups from docker inside. so without explicitly running judgehost with appreciate flags, we simply lose multi-core powers and we did. 
