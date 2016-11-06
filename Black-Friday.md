@@ -1,5 +1,5 @@
 During 16th Amirkabir ICPC Contest we had the worst OPS mistakes ever in `domjudge` history!
-At this page i tried to list some toughs from Friday.
+At this page i tried to list some experiences from Friday.
 
 # Dockerized environment
 Not a mistake by itself, we partially used docker in earlier contests without any problems. docker allowed us to quickly change hosts and renew instances without any time-costing server setups! But there are two mistakes:
