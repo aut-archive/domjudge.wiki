@@ -11,7 +11,7 @@ CGROUP Should be enabled and it was not available in any of our fresh ubuntu VMs
 Current dockerized environment had one big mistake, docker won't handle cpu affinity as `judgehost` is directly managing cgroups from docker inside. so without explicitly running judgehost with appreciate flags, we simply lose multi-core powers and we did. 
 
 # Worker API Architecture
-> The way domjudge workers work is pulling method, which is judge host are configured to periodically request `domserver api` for new submissions, then they receive the bundle and claim them self as judgehost.(the problem is claimed will no anymore assigned by api to any other judgehost)
+> The way domjudge workers work is pulling method, which is judge host are configured to periodically request `domserver API` for new submissions, then they receive the bundle and claim them self as judgehost.(the problem is claimed will no anymore assigned by API to any other judgehost)
 
 Here was our network architecture:
 
@@ -44,7 +44,7 @@ This makes lots of inconsistency with domjudge as it assumes those hosts are con
 **Solution** Simply assigning (same?) hostnames to judgehost containers
  
 # No printer!
-This was not actually an issue, but a fully working built-in solution and configuration is relly needed an (we was already solved this in [daavar](https://github.com/daavar/daavar-legacy) so we will be keep working on backporting this feature to original domjudge) 
+This was not actually an issue, but a fully working built-in solution and configuration is really needed an (we was already solved this in [daavar](https://github.com/daavar/daavar-legacy) so we will be keep working on backporting this feature to original domjudge) 
 
 
  
